@@ -1,5 +1,5 @@
-* Home
-* Installazione
- ** Prima di iniziare
- ** Primo Metodo
- ** Secondo Metodo
+* [[ Home ]]
+* [[ Installazione ]]
+  * Prima di iniziare
+  * Primo Metodo
+  * Secondo Metodo
